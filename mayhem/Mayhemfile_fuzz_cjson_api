@@ -1,0 +1,9 @@
+project: savantenvs/cjsonobject
+target: fuzz_cjson_api
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cjson_api/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cjson_api
+    libfuzzer: true
+    timeout: 5
